@@ -11,10 +11,11 @@ def multiply(x: float, y: float) -> float:
 
 
 def divide(x: float, y: float) -> float:
-    if y == 0:
-        raise ValueError("Cannot divide by zero.")
-    return x / y
 
+  ''' if y == 0:
+       raise ValueError("Cannot divide by zero.") '''
+ 
+    return x / y 
 
 def main():
     operations = {
